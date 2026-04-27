@@ -1,0 +1,29 @@
+pf2025 EjemploCalculadora
+decl
+Ent a, b, resultado;
+cad nombreUsuario;
+Bool esValido, terminado;
+inicio
+impcad("Ingrese el primer numero");
+leerdig(a);
+impcad("Ingrese el segundo numero");
+leerdig(b);
+resultado := a + b;
+impcad("El resultado de la suma es:");
+impdig(resultado);
+resultado := a * b;
+impcad("El resultado de la multiplicacion es:");
+impdig(resultado);
+resultado := a - b;
+impcad("El resultado de la resta es:");
+impdig(resultado);
+resultado := a / b;
+impcad("El resultado de la division es:");
+impdig(resultado);
+esValido := true;
+impcad("Ingrese su nombre:");
+leercad(nombreUsuario);
+impcad("Hola usuario:");
+impcad(nombreUsuario);
+resultado := a @ b;
+fin

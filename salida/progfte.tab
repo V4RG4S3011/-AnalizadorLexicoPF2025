@@ -1,0 +1,43 @@
+============================================================
+        TABLA DE SIMBOLOS - ANALIZADOR LEXICO PF2025
+============================================================
+No     LEXEMA                    TOKEN           REF   
+------------------------------------------------------------
+1      pf2025                    PROG            100   
+2      EjemploCalculadora        id              600   
+3      decl                      DECL            101   
+4      Ent                       TIPO            200   
+5      a                         id              601   
+6      ,                         COMA            509   
+7      b                         id              602   
+8      resultado                 id              603   
+9      ;                         PC              500   
+10     cad                       TIPO            200   
+11     nombreUsuario             id              604   
+12     Bool                      TIPO            200   
+13     esValido                  id              605   
+14     terminado                 id              606   
+15     inicio                    INICIO          102   
+16     impcad                    IMPCAD          303   
+17     (                         PAREN           506   
+18     "Ingrese el primer numero" CAD_LIT         800   
+19     )                         TESIS           507   
+20     leerdig                   LEERDIG         300   
+21     "Ingrese el segundo numero" CAD_LIT         801   
+22     :=                        ASIG            501   
+23     +                         MAS             502   
+24     "El resultado de la suma es:" CAD_LIT         802   
+25     impdig                    IMPDIG          302   
+26     *                         MUL             505   
+27     "El resultado de la multiplicacion es:" CAD_LIT         803   
+28     -                         MENOS           503   
+29     "El resultado de la resta es:" CAD_LIT         804   
+30     /                         DIV             504   
+31     "El resultado de la division es:" CAD_LIT         805   
+32     true                      CTE_BOOL        400   
+33     "Ingrese su nombre:"      CAD_LIT         806   
+34     leercad                   LEERCAD         301   
+35     "Hola usuario:"           CAD_LIT         807   
+36     fin                       FIN             103   
+============================================================
+Total de simbolos: 36

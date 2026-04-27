@@ -1,0 +1,148 @@
+======================================================================
+     LISTA DE LEXEMAS Y TOKENS - ANALIZADOR LEXICO PF2025
+======================================================================
+
+--- TOKENS RECONOCIDOS ---
+----------------------------------------------------------------------
+Renglon: 1, Lexema: pf2025, Token: 100 PROG
+Renglon: 1, Lexema: EjemploCalculadora, Token: 600 id
+Renglon: 2, Lexema: decl, Token: 101 DECL
+Renglon: 4, Lexema: Ent, Token: 200 TIPO
+Renglon: 4, Lexema: a, Token: 601 id
+Renglon: 4, Lexema: ,, Token: 509 COMA
+Renglon: 4, Lexema: b, Token: 602 id
+Renglon: 4, Lexema: ,, Token: 509 COMA
+Renglon: 4, Lexema: resultado, Token: 603 id
+Renglon: 4, Lexema: ;, Token: 500 PC
+Renglon: 5, Lexema: cad, Token: 200 TIPO
+Renglon: 5, Lexema: nombreUsuario, Token: 604 id
+Renglon: 5, Lexema: ;, Token: 500 PC
+Renglon: 6, Lexema: Bool, Token: 200 TIPO
+Renglon: 6, Lexema: esValido, Token: 605 id
+Renglon: 6, Lexema: ,, Token: 509 COMA
+Renglon: 6, Lexema: terminado, Token: 606 id
+Renglon: 6, Lexema: ;, Token: 500 PC
+Renglon: 7, Lexema: inicio, Token: 102 INICIO
+Renglon: 9, Lexema: impcad, Token: 303 IMPCAD
+Renglon: 9, Lexema: (, Token: 506 PAREN
+Renglon: 9, Lexema: "Ingrese el primer numero", Token: 800 CAD_LIT
+Renglon: 9, Lexema: ), Token: 507 TESIS
+Renglon: 9, Lexema: ;, Token: 500 PC
+Renglon: 10, Lexema: leerdig, Token: 300 LEERDIG
+Renglon: 10, Lexema: (, Token: 506 PAREN
+Renglon: 10, Lexema: a, Token: 601 id
+Renglon: 10, Lexema: ), Token: 507 TESIS
+Renglon: 10, Lexema: ;, Token: 500 PC
+Renglon: 11, Lexema: impcad, Token: 303 IMPCAD
+Renglon: 11, Lexema: (, Token: 506 PAREN
+Renglon: 11, Lexema: "Ingrese el segundo numero", Token: 801 CAD_LIT
+Renglon: 11, Lexema: ), Token: 507 TESIS
+Renglon: 11, Lexema: ;, Token: 500 PC
+Renglon: 12, Lexema: leerdig, Token: 300 LEERDIG
+Renglon: 12, Lexema: (, Token: 506 PAREN
+Renglon: 12, Lexema: b, Token: 602 id
+Renglon: 12, Lexema: ), Token: 507 TESIS
+Renglon: 12, Lexema: ;, Token: 500 PC
+Renglon: 13, Lexema: resultado, Token: 603 id
+Renglon: 13, Lexema: :=, Token: 501 ASIG
+Renglon: 13, Lexema: a, Token: 601 id
+Renglon: 13, Lexema: +, Token: 502 MAS
+Renglon: 13, Lexema: b, Token: 602 id
+Renglon: 13, Lexema: ;, Token: 500 PC
+Renglon: 14, Lexema: impcad, Token: 303 IMPCAD
+Renglon: 14, Lexema: (, Token: 506 PAREN
+Renglon: 14, Lexema: "El resultado de la suma es:", Token: 802 CAD_LIT
+Renglon: 14, Lexema: ), Token: 507 TESIS
+Renglon: 14, Lexema: ;, Token: 500 PC
+Renglon: 15, Lexema: impdig, Token: 302 IMPDIG
+Renglon: 15, Lexema: (, Token: 506 PAREN
+Renglon: 15, Lexema: resultado, Token: 603 id
+Renglon: 15, Lexema: ), Token: 507 TESIS
+Renglon: 15, Lexema: ;, Token: 500 PC
+Renglon: 17, Lexema: resultado, Token: 603 id
+Renglon: 17, Lexema: :=, Token: 501 ASIG
+Renglon: 17, Lexema: a, Token: 601 id
+Renglon: 17, Lexema: *, Token: 505 MUL
+Renglon: 17, Lexema: b, Token: 602 id
+Renglon: 17, Lexema: ;, Token: 500 PC
+Renglon: 18, Lexema: impcad, Token: 303 IMPCAD
+Renglon: 18, Lexema: (, Token: 506 PAREN
+Renglon: 18, Lexema: "El resultado de la multiplicacion es:", Token: 803 CAD_LIT
+Renglon: 18, Lexema: ), Token: 507 TESIS
+Renglon: 18, Lexema: ;, Token: 500 PC
+Renglon: 19, Lexema: impdig, Token: 302 IMPDIG
+Renglon: 19, Lexema: (, Token: 506 PAREN
+Renglon: 19, Lexema: resultado, Token: 603 id
+Renglon: 19, Lexema: ), Token: 507 TESIS
+Renglon: 19, Lexema: ;, Token: 500 PC
+Renglon: 20, Lexema: resultado, Token: 603 id
+Renglon: 20, Lexema: :=, Token: 501 ASIG
+Renglon: 20, Lexema: a, Token: 601 id
+Renglon: 20, Lexema: -, Token: 503 MENOS
+Renglon: 20, Lexema: b, Token: 602 id
+Renglon: 20, Lexema: ;, Token: 500 PC
+Renglon: 21, Lexema: impcad, Token: 303 IMPCAD
+Renglon: 21, Lexema: (, Token: 506 PAREN
+Renglon: 21, Lexema: "El resultado de la resta es:", Token: 804 CAD_LIT
+Renglon: 21, Lexema: ), Token: 507 TESIS
+Renglon: 21, Lexema: ;, Token: 500 PC
+Renglon: 22, Lexema: impdig, Token: 302 IMPDIG
+Renglon: 22, Lexema: (, Token: 506 PAREN
+Renglon: 22, Lexema: resultado, Token: 603 id
+Renglon: 22, Lexema: ), Token: 507 TESIS
+Renglon: 22, Lexema: ;, Token: 500 PC
+Renglon: 23, Lexema: resultado, Token: 603 id
+Renglon: 23, Lexema: :=, Token: 501 ASIG
+Renglon: 23, Lexema: a, Token: 601 id
+Renglon: 23, Lexema: /, Token: 504 DIV
+Renglon: 23, Lexema: b, Token: 602 id
+Renglon: 23, Lexema: ;, Token: 500 PC
+Renglon: 24, Lexema: impcad, Token: 303 IMPCAD
+Renglon: 24, Lexema: (, Token: 506 PAREN
+Renglon: 24, Lexema: "El resultado de la division es:", Token: 805 CAD_LIT
+Renglon: 24, Lexema: ), Token: 507 TESIS
+Renglon: 24, Lexema: ;, Token: 500 PC
+Renglon: 25, Lexema: impdig, Token: 302 IMPDIG
+Renglon: 25, Lexema: (, Token: 506 PAREN
+Renglon: 25, Lexema: resultado, Token: 603 id
+Renglon: 25, Lexema: ), Token: 507 TESIS
+Renglon: 25, Lexema: ;, Token: 500 PC
+Renglon: 26, Lexema: esValido, Token: 605 id
+Renglon: 26, Lexema: :=, Token: 501 ASIG
+Renglon: 26, Lexema: true, Token: 400 CTE_BOOL
+Renglon: 26, Lexema: ;, Token: 500 PC
+Renglon: 27, Lexema: impcad, Token: 303 IMPCAD
+Renglon: 27, Lexema: (, Token: 506 PAREN
+Renglon: 27, Lexema: "Ingrese su nombre:", Token: 806 CAD_LIT
+Renglon: 27, Lexema: ), Token: 507 TESIS
+Renglon: 27, Lexema: ;, Token: 500 PC
+Renglon: 28, Lexema: leercad, Token: 301 LEERCAD
+Renglon: 28, Lexema: (, Token: 506 PAREN
+Renglon: 28, Lexema: nombreUsuario, Token: 604 id
+Renglon: 28, Lexema: ), Token: 507 TESIS
+Renglon: 28, Lexema: ;, Token: 500 PC
+Renglon: 29, Lexema: impcad, Token: 303 IMPCAD
+Renglon: 29, Lexema: (, Token: 506 PAREN
+Renglon: 29, Lexema: "Hola usuario:", Token: 807 CAD_LIT
+Renglon: 29, Lexema: ), Token: 507 TESIS
+Renglon: 29, Lexema: ;, Token: 500 PC
+Renglon: 30, Lexema: impcad, Token: 303 IMPCAD
+Renglon: 30, Lexema: (, Token: 506 PAREN
+Renglon: 30, Lexema: nombreUsuario, Token: 604 id
+Renglon: 30, Lexema: ), Token: 507 TESIS
+Renglon: 30, Lexema: ;, Token: 500 PC
+Renglon: 32, Lexema: resultado, Token: 603 id
+Renglon: 32, Lexema: :=, Token: 501 ASIG
+Renglon: 32, Lexema: a, Token: 601 id
+Renglon: 32, Lexema: b, Token: 602 id
+Renglon: 32, Lexema: ;, Token: 500 PC
+Renglon: 33, Lexema: fin, Token: 103 FIN
+
+======================================================================
+--- ERRORES LEXICOS ---
+----------------------------------------------------------------------
+Renglon: 32, Simbolo no identificado: @ (posible error)
+
+======================================================================
+Total de tokens: 133
+Total de errores: 1
